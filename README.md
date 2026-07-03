@@ -119,9 +119,3 @@ The project demonstrates the following SQL operations:
 ##  Author
 
 **Tejasvini R Hombal**
-
----
-
-## 📄 License
-
-This project is created for educational and learning purposes.
